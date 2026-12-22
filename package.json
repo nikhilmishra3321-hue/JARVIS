@@ -1,3 +1,4 @@
+```json
 {
   "name": "jarvis-assistant",
   "version": "1.0.0",
@@ -9,7 +10,7 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "next": "15.1.6",
+    "next": "15.5.31",
     "react": "19.0.0",
     "react-dom": "19.0.0"
   },
@@ -21,3 +22,4 @@
     "vitest": "^2.1.8"
   }
 }
+```
