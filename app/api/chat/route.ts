@@ -127,6 +127,9 @@ export async function POST(req: Request) {
     return NextResponse.json({ error: "invalid json" }, { status: 400 });
   }
 
+  if (!body || typeof body !== "object" || Array.isArray(body)) {
+    return NextResponse.json({ error: "invalid request body" }, { status: 400 });
+  }
   if (typeof body.text !== "string") {
     return NextResponse.json({ error: "text required" }, { status: 400 });
   }
